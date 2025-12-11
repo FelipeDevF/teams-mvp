@@ -1,0 +1,7 @@
+flowchart TD
+  M[Reunião termina] --> T[Transcrição disponível]
+  T --> S[Webhook/Job: obter transcript]
+  S --> N[Normalizar]
+  N --> C[Chunk + Embeddings]
+  C --> P[LLM: riscos]
+  P --> G[Salvar e notificar]
